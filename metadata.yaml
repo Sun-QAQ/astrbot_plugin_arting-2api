@@ -2,5 +2,5 @@ name: astrbot_plugin_arting-2api
 desc: 用于astrbot，通过arting-2api调用Arting.ai进行图片生成的插件。
 help: 输入 /arting 查看关键词回复帮助。
 version: v1.0.0
-author: Claude Code(集成arting-2api)
-repo:
+author: Sun-QAQ
+repo: https://github.com/Sun-QAQ/astrbot_plugin_arting-2api
